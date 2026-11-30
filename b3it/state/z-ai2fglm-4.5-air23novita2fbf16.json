@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "z-ai/glm-4.5-air",
+    "provider": "novita/bf16",
+    "cost": [
+      0.13,
+      0.85
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 1.205e-6,
+    "created": "2025-07-25T19:20:58Z",
+    "last_seen": "2026-11-24T10:30:37Z",
+    "supports_temperature": null,
+    "supports_logprobs": null
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-11-30T09:25:33Z",
+    "last_recheck": "2026-11-30T09:25:33Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}
