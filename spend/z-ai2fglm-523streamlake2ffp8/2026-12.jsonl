@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-01T16:49:54Z","kind":"vetting","cost":5.52e-6,"n_queries":1,"n_errors":0}
+{"timestamp":"2026-12-01T16:55:04Z","kind":"recheck","cost":0.11039999999996322,"n_queries":20000,"n_errors":0}
