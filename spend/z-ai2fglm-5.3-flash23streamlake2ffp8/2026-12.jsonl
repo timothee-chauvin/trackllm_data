@@ -1,3 +1,4 @@
 {"timestamp":"2026-12-01T09:39:19Z","kind":"monitor","cost":0.00034498940000000016,"n_queries":200,"n_errors":12}
 {"timestamp":"2026-12-01T09:39:19Z","kind":"reinit","cost":0.004037110000000173,"n_queries":2200,"n_errors":0}
 {"timestamp":"2026-12-01T16:49:54Z","kind":"vetting","cost":1.4454999999999998e-6,"n_queries":1,"n_errors":0}
+{"timestamp":"2026-12-02T16:31:03Z","kind":"monitor","cost":0.0,"n_queries":200,"n_errors":200}
