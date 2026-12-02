@@ -17,8 +17,8 @@
   "status": "retired",
   "retired": {
     "reason": "too_expensive",
-    "since": "2026-11-18T08:09:36Z",
-    "last_recheck": "2026-11-18T08:09:36Z"
+    "since": "2026-12-02T22:19:31Z",
+    "last_recheck": "2026-12-02T22:19:31Z"
   },
   "epochs": [],
   "deselected_since": null,
