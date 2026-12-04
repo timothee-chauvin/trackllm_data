@@ -6,3 +6,4 @@
 {"timestamp":"2026-12-04T01:36:22Z","kind":"vetting","cost":4.95e-7,"n_queries":1,"n_errors":0}
 {"timestamp":"2026-12-04T01:42:12Z","kind":"onboard","cost":0.00989999999999646,"n_queries":20000,"n_errors":0}
 {"timestamp":"2026-12-04T08:37:47Z","kind":"lt","cost":9.9e-7,"n_queries":2,"n_errors":0}
+{"timestamp":"2026-12-04T10:28:53Z","kind":"monitor","cost":0.0000990000000000002,"n_queries":200,"n_errors":0}
