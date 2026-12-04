@@ -7,3 +7,4 @@
 {"timestamp":"2026-12-03T13:27:19Z","kind":"lt","cost":3.34e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-03T20:48:13Z","kind":"monitor","cost":0.00018368000000000022,"n_queries":200,"n_errors":0}
 {"timestamp":"2026-12-03T20:48:13Z","kind":"reinit","cost":0.018551679999996552,"n_queries":20200,"n_errors":0}
+{"timestamp":"2026-12-04T01:36:22Z","kind":"vetting","cost":2.6099999999999996e-6,"n_queries":1,"n_errors":0}
