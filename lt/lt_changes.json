@@ -1444,11 +1444,11 @@
   "qwen2fqwen3.8-27b23wafer": [
     {
       "endpoint": "qwen2fqwen3.8-27b23wafer",
-      "index": 247,
-      "date": "2026-11-24T17:45:01Z",
-      "sigma": 105.52435083225633,
+      "index": 244,
+      "date": "2026-11-21T09:52:28Z",
+      "sigma": 105.26880356540522,
       "first_detected": "2026-12-05T00:58:25.923499Z",
-      "level_shift": 0.7820571428571429,
+      "level_shift": 0.6348,
       "published": true
     }
   ],
@@ -1595,5 +1595,7 @@
   "nvidia2fnemotron-3.5-super-vl23nebius2ffp4": [],
   "moonshotai2fkimi-k3.1-pro23morph2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-101723morph2ffast": [],
-  "qwen2fqwen4-max23alibaba": []
+  "qwen2fqwen4-max23alibaba": [],
+  "deepseek2fdeepseek-v4.1-flash-101723ambient2ffp4": [],
+  "moonshotai2fkimi-k323kt": []
 }
