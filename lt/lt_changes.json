@@ -1441,7 +1441,17 @@
   "prism-ml2fternary-bonsai-2-27b23darkbloom2fint4": [],
   "deepseek2fdeepseek-v4-pro-081323wafer": [],
   "deepseek2fdeepseek-v4.1-flash23sail-research2ffp4": [],
-  "qwen2fqwen3.8-27b23wafer": [],
+  "qwen2fqwen3.8-27b23wafer": [
+    {
+      "endpoint": "qwen2fqwen3.8-27b23wafer",
+      "index": 244,
+      "date": "2026-11-21T09:52:28Z",
+      "sigma": 105.26880356540522,
+      "first_detected": "2026-12-05T00:58:25.923499Z",
+      "level_shift": 0.6348,
+      "published": true
+    }
+  ],
   "mistralai2fmistral-nemo23io-net2ffp16": [],
   "deepseek2fdeepseek-v4-flash-073123sail-research2fus": [],
   "deepseek2fdeepseek-v4-flash-073123cohere": [],
@@ -1584,5 +1594,6 @@
   "xiaomi2fmimo-v2.6-flash23tenstorrent2ffp8": [],
   "nvidia2fnemotron-3.5-super-vl23nebius2ffp4": [],
   "moonshotai2fkimi-k3.1-pro23morph2ffp8": [],
-  "deepseek2fdeepseek-v4.1-flash-101723morph2ffast": []
+  "deepseek2fdeepseek-v4.1-flash-101723morph2ffast": [],
+  "qwen2fqwen4-max23alibaba": []
 }
