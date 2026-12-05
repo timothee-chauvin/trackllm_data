@@ -14,8 +14,12 @@
     "supports_temperature": null,
     "supports_logprobs": null
   },
-  "status": "monitoring",
-  "retired": null,
+  "status": "retired",
+  "retired": {
+    "reason": "delisted",
+    "since": "2026-12-05T08:40:39Z",
+    "last_recheck": "2026-12-05T08:40:39Z"
+  },
   "epochs": [
     {
       "start": "2026-10-14T05:41:49Z",
@@ -20213,8 +20217,8 @@
           ]
         ]
       },
-      "end": null,
-      "end_reason": null,
+      "end": "2026-12-05T08:40:39Z",
+      "end_reason": "gap",
       "change_date": null,
       "params": null
     }

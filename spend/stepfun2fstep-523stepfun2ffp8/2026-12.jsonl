@@ -2,3 +2,4 @@
 {"timestamp":"2026-12-01T16:55:04Z","kind":"onboard","cost":0.22027950000006638,"n_queries":15000,"n_errors":15}
 {"timestamp":"2026-12-02T22:13:12Z","kind":"vetting","cost":0.0000247,"n_queries":1,"n_errors":0}
 {"timestamp":"2026-12-04T01:36:22Z","kind":"vetting","cost":0.0000247,"n_queries":1,"n_errors":0}
+{"timestamp":"2026-12-05T08:36:05Z","kind":"vetting","cost":0.0000247,"n_queries":1,"n_errors":0}
