@@ -4,3 +4,5 @@
 {"timestamp":"2026-12-02T22:13:12Z","kind":"vetting","cost":2.8500000000000007e-6,"n_queries":1,"n_errors":0}
 {"timestamp":"2026-12-03T20:48:13Z","kind":"monitor","cost":0.0005400000000000016,"n_queries":200,"n_errors":0}
 {"timestamp":"2026-12-04T10:28:53Z","kind":"monitor","cost":0.0005400000000000016,"n_queries":200,"n_errors":0}
+{"timestamp":"2026-12-05T02:43:53Z","kind":"monitor","cost":0.0005400000000000016,"n_queries":200,"n_errors":0}
+{"timestamp":"2026-12-05T02:43:53Z","kind":"reinit","cost":0.05454870000001702,"n_queries":20200,"n_errors":0}

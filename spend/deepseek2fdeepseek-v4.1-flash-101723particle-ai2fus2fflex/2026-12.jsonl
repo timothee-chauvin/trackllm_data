@@ -11,3 +11,5 @@
 {"timestamp":"2026-12-04T10:28:53Z","kind":"monitor","cost":0.000075,"n_queries":200,"n_errors":0}
 {"timestamp":"2026-12-04T17:59:13Z","kind":"lt","cost":1.9e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-05T00:58:22Z","kind":"lt","cost":1.9e-6,"n_queries":2,"n_errors":0}
+{"timestamp":"2026-12-05T02:43:53Z","kind":"monitor","cost":0.000075,"n_queries":200,"n_errors":0}
+{"timestamp":"2026-12-05T02:43:53Z","kind":"reinit","cost":0.007575000000003271,"n_queries":20200,"n_errors":0}
