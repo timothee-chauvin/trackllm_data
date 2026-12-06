@@ -1597,5 +1597,6 @@
   "deepseek2fdeepseek-v4.1-flash-101723morph2ffast": [],
   "qwen2fqwen4-max23alibaba": [],
   "deepseek2fdeepseek-v4.1-flash-101723ambient2ffp4": [],
-  "moonshotai2fkimi-k323kt": []
+  "moonshotai2fkimi-k323kt": [],
+  "deepseek2fdeepseek-v4.1-flash-101723nebius2ffp4": []
 }
