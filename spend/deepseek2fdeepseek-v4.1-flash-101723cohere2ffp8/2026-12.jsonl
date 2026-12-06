@@ -14,3 +14,4 @@
 {"timestamp":"2026-12-05T08:36:05Z","kind":"vetting","cost":4.95e-7,"n_queries":1,"n_errors":0}
 {"timestamp":"2026-12-05T18:08:12Z","kind":"lt","cost":9.9e-7,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-06T00:12:58Z","kind":"lt","cost":9.9e-7,"n_queries":2,"n_errors":0}
+{"timestamp":"2026-12-06T01:58:30Z","kind":"monitor","cost":0.0000990000000000002,"n_queries":200,"n_errors":0}
