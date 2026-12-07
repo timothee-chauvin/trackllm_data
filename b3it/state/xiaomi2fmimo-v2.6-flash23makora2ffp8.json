@@ -16,9 +16,9 @@
   },
   "status": "retired",
   "retired": {
-    "reason": "stalled",
-    "since": "2026-11-23T01:14:43Z",
-    "last_recheck": "2026-11-23T01:14:43Z"
+    "reason": "no_bis",
+    "since": "2026-12-07T09:20:09Z",
+    "last_recheck": "2026-12-07T09:20:09Z"
   },
   "epochs": [
     {
