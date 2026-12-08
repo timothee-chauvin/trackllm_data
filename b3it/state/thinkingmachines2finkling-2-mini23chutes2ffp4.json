@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "chutes/fp4",
+    "cost": [
+      0.025,
+      0.1
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 9e-7,
+    "created": "2026-11-21T02:19:45Z",
+    "last_seen": "2026-12-08T11:29:47Z",
+    "supports_temperature": true,
+    "supports_logprobs": false
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-08T11:35:41Z",
+    "last_recheck": "2026-12-08T11:35:41Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}

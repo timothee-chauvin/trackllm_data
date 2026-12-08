@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "z-ai/glm-5.4",
+    "provider": "alibaba",
+    "cost": [
+      1.4,
+      4.4
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 0.0000226,
+    "created": "2026-12-02T04:47:16Z",
+    "last_seen": "2026-12-08T11:29:47Z",
+    "supports_temperature": true,
+    "supports_logprobs": true
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-08T11:35:41Z",
+    "last_recheck": "2026-12-08T11:35:41Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}
