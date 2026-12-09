@@ -1126,18 +1126,18 @@
       "endpoint": "meta-llama2fllama-3.2-3b-instruct23parasail2fbf16",
       "index": 588,
       "date": "2026-08-20T16:50:43Z",
-      "sigma": 115.98744825958364,
+      "sigma": 116.02085259252779,
       "first_detected": "2026-08-20T17:01:25.387244Z",
-      "level_shift": 0.20327142857142858,
+      "level_shift": 0.19147142857142857,
       "published": true
     },
     {
       "endpoint": "meta-llama2fllama-3.2-3b-instruct23parasail2fbf16",
       "index": 919,
       "date": "2026-10-01T23:12:45Z",
-      "sigma": 129.72918035182224,
+      "sigma": 129.7289209034201,
       "first_detected": "2026-10-07T07:25:48.086939Z",
-      "level_shift": 0.9705142857142858,
+      "level_shift": 0.7339285714285715,
       "published": true
     }
   ],
@@ -1463,7 +1463,17 @@
   "qwen2fqwen3.8-omni-flash23alibaba": [],
   "deepseek2fdeepseek-v4-flash-073123reka": [],
   "rekaai2freka-edge23reka": [],
-  "rekaai2freka-flash-323reka": [],
+  "rekaai2freka-flash-323reka": [
+    {
+      "endpoint": "rekaai2freka-flash-323reka",
+      "index": 237,
+      "date": "2026-11-26T15:16:05Z",
+      "sigma": null,
+      "first_detected": "2026-12-09T21:04:33.169932Z",
+      "level_shift": 1.4127571428571428,
+      "published": true
+    }
+  ],
   "qwen2fqwen3.8-27b23reka": [],
   "google2fgemma-4-26b-a4b-it23io-net2fbf16": [],
   "google2fgemma-4-31b-it23io-net": [],
