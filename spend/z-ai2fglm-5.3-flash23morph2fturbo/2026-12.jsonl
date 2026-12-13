@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-13T14:00:47Z","kind":"vetting","cost":6.5000000000000004e-6,"n_queries":1,"n_errors":0}
+{"timestamp":"2026-12-13T14:13:17Z","kind":"onboard","cost":0.12993740000005347,"n_queries":20000,"n_errors":10}

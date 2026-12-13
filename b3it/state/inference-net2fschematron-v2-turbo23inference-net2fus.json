@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "inference-net/schematron-v2-turbo",
+    "provider": "inference-net/us",
+    "cost": [
+      0.03,
+      0.15
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 1.08e-6,
+    "created": "2026-09-12T01:35:49Z",
+    "last_seen": "2026-12-13T14:00:47Z",
+    "supports_temperature": true,
+    "supports_logprobs": false
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-13T14:13:17Z",
+    "last_recheck": "2026-12-13T14:13:17Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}
