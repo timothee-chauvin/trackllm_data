@@ -1,1 +1,1 @@
-{"seen_errors":[]}
+{"seen_errors":[{"http_code":503,"message":"{\"message\":\"Provider returned error\",\"code\":503,\"metadata\":{\"raw\":\"{\\\"error\\\":{\\\"message\\\":\\\"No healthy backends available for model 'google/gemma-4-31B-it'\\\",\\\"type\\\":\\\"overloaded_error\\\",\\\"param\\\":\\\"model\\\",\\\"code\\\":\\\"backends_unhealthy\\\"}}\",\"provider_name\":\"AkashML\",\"is_byok\":false,\"provider_error_code\":\"backends_unhealthy\"}}"}]}
