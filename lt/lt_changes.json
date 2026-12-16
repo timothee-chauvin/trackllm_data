@@ -1622,5 +1622,8 @@
   "deepseek2fdeepseek-v4-flash-073123nebius2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-101723inceptron2ffp4": [],
   "tencent2fhy423together": [],
-  "google2fgemma-4-26b-a4b-it23darkbloom2fint4": []
+  "google2fgemma-4-26b-a4b-it23darkbloom2fint4": [],
+  "nvidia2fnemotron-3-ultra-550b-a55b23fireworks": [],
+  "nvidia2fnemotron-3.5-super-vl23primalabs2fnvfp4": [],
+  "qwen2fqwen3.8-27b23pearl-research2ffp8": []
 }
