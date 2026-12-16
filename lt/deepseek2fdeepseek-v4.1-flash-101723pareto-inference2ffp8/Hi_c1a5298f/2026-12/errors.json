@@ -1,1 +1,1 @@
-{"seen_errors":[]}
+{"seen_errors":[{"http_code":400,"message":"{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"error\\\":{\\\"message\\\":\\\"This model is coming soon.\\\",\\\"type\\\":\\\"invalid_request_error\\\",\\\"param\\\":\\\"model\\\",\\\"code\\\":\\\"model_coming_soon\\\"}}\",\"provider_name\":\"Pareto Inference\",\"is_byok\":false,\"provider_error_code\":\"model_coming_soon\"}}"}]}
