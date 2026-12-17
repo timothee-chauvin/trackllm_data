@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "cerebras/fp16",
+    "cost": [
+      0.19,
+      1.5
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 0.00001054,
+    "created": "2026-11-09T22:04:07Z",
+    "last_seen": "2026-12-17T06:46:37Z",
+    "supports_temperature": true,
+    "supports_logprobs": false
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-17T06:52:22Z",
+    "last_recheck": "2026-12-17T06:52:22Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}

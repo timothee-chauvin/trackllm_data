@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "baseten/us",
+    "cost": [
+      0.231,
+      0.924
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 2.31e-6,
+    "created": "2026-10-17T08:27:04Z",
+    "last_seen": "2026-12-17T06:46:37Z",
+    "supports_temperature": true,
+    "supports_logprobs": false
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-17T06:52:22Z",
+    "last_recheck": "2026-12-17T06:52:22Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}
