@@ -1625,5 +1625,14 @@
   "google2fgemma-4-26b-a4b-it23darkbloom2fint4": [],
   "nvidia2fnemotron-3-ultra-550b-a55b23fireworks": [],
   "nvidia2fnemotron-3.5-super-vl23primalabs2fnvfp4": [],
-  "qwen2fqwen3.8-27b23pearl-research2ffp8": []
+  "qwen2fqwen3.8-27b23pearl-research2ffp8": [],
+  "deepseek2fdeepseek-v4-pro-081323pearl-research2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-101723google-vertex2fglobal": [],
+  "deepseek2fdeepseek-v4.1-flash-101723together2fus": [],
+  "deepseek2fdeepseek-v4.1-flash23together2fus": [],
+  "google2fgemma-4-26b-a4b-it23io-net2ffp8": [],
+  "google2fgemma-4-26b-a4b-it23nextbit2ffp4": [],
+  "mistralai2fmistral-nemo23io-net2ffp8": [],
+  "thinkingmachines2finkling-2-mini23primeintellect2ffast": [],
+  "thinkingmachines2finkling-2-mini23primeintellect2fflex": []
 }
