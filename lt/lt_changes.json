@@ -1636,5 +1636,7 @@
   "thinkingmachines2finkling-2-mini23primeintellect2ffast": [],
   "thinkingmachines2finkling-2-mini23primeintellect2fflex": [],
   "deepseek2fdeepseek-v4.1-flash-101723together2ffast": [],
-  "tencent2fhy4-flash23fireworks": []
+  "tencent2fhy4-flash23fireworks": [],
+  "deepseek2fdeepseek-v4.1-flash-101723fireworks2fflex": [],
+  "qwen2fqwen3.6-35b-a3b23ambient2ffp8": []
 }
