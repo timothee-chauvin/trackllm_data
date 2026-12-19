@@ -1,0 +1,1 @@
+{"seen_errors":[{"http_code":530,"message":"{\"message\":\"Provider returned error\",\"code\":530,\"metadata\":{\"raw\":\"error code: 1016\\n\",\"provider_name\":\"DekaLLM\",\"is_byok\":false}}"}]}
