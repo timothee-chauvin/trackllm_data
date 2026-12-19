@@ -1638,5 +1638,16 @@
   "deepseek2fdeepseek-v4.1-flash-101723together2ffast": [],
   "tencent2fhy4-flash23fireworks": [],
   "deepseek2fdeepseek-v4.1-flash-101723fireworks2fflex": [],
-  "qwen2fqwen3.6-35b-a3b23ambient2ffp8": []
+  "qwen2fqwen3.6-35b-a3b23ambient2ffp8": [],
+  "google2fgemma-4-26b-a4b-it23primeintellect2fbf16": [],
+  "mistralai2fmistral-nemo23nextbit2fint4": [],
+  "qwen2fqwen3.5-9b23primeintellect2fbf16": [],
+  "qwen2fqwen3.5-9b23primeintellect2ffast": [],
+  "qwen2fqwen3.5-9b23primeintellect2fflex": [],
+  "qwen2fqwen3.6-35b-a3b23primeintellect2ffast": [],
+  "qwen2fqwen3.6-35b-a3b23primeintellect2fflex": [],
+  "qwen2fqwen3.6-35b-a3b23primeintellect2ffp8": [],
+  "qwen2fqwen3.8-27b23primeintellect2ffast": [],
+  "qwen2fqwen3.8-27b23primeintellect2fflex": [],
+  "qwen2fqwen3.8-27b23primeintellect2ffp8": []
 }
