@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "tencent/hy4-flash",
+    "provider": "featherless/fp8",
+    "cost": [
+      0.0585,
+      0.21525
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 1.677e-6,
+    "created": "2026-11-16T14:18:26Z",
+    "last_seen": "2026-12-21T06:36:04Z",
+    "supports_temperature": true,
+    "supports_logprobs": false
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-21T06:41:42Z",
+    "last_recheck": "2026-12-21T06:41:42Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}
