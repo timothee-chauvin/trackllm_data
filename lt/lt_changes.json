@@ -1650,5 +1650,6 @@
   "qwen2fqwen3.8-27b23primeintellect2ffast": [],
   "qwen2fqwen3.8-27b23primeintellect2fflex": [],
   "qwen2fqwen3.8-27b23primeintellect2ffp8": [],
-  "tencent2fhy4-flash23pearl-research2ffp8": []
+  "tencent2fhy4-flash23pearl-research2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-101723pearl-research2ffp4": []
 }
