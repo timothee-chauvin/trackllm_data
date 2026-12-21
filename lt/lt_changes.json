@@ -1379,11 +1379,11 @@
   "deepseek2fdeepseek-v4-pro-081323streamlake": [
     {
       "endpoint": "deepseek2fdeepseek-v4-pro-081323streamlake",
-      "index": 383,
-      "date": "2026-12-15T05:07:12Z",
-      "sigma": 16.933464814645895,
+      "index": 384,
+      "date": "2026-12-16T01:11:45Z",
+      "sigma": 17.952941509229614,
       "first_detected": "2026-12-21T08:58:37.973523Z",
-      "level_shift": 0.6929000000000001,
+      "level_shift": 0.3517380952380953,
       "published": true
     }
   ],
@@ -1662,5 +1662,8 @@
   "qwen2fqwen3.8-27b23primeintellect2ffp8": [],
   "tencent2fhy4-flash23pearl-research2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-101723pearl-research2ffp4": [],
-  "deepseek2fdeepseek-v4.1-flash-10173atee23near-ai": []
+  "deepseek2fdeepseek-v4.1-flash-10173atee23near-ai": [],
+  "deepseek2fdeepseek-v4.1-flash-101723modal2ffast": [],
+  "inclusionai2fling-3.0-flash23antdigital2ffp8": [],
+  "inclusionai2fling-3.1-flash23antdigital2ffp8": []
 }
