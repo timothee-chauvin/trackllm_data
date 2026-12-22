@@ -70,3 +70,4 @@
 {"timestamp":"2026-12-21T08:58:34Z","kind":"lt","cost":5.46e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-21T18:58:32Z","kind":"lt","cost":5.46e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-22T01:25:46Z","kind":"lt","cost":5.46e-6,"n_queries":2,"n_errors":0}
+{"timestamp":"2026-12-22T07:10:14Z","kind":"vetting","cost":2.73e-6,"n_queries":1,"n_errors":0}
