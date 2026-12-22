@@ -1,1 +1,1 @@
-{"seen_errors":[]}
+{"seen_errors":[{"http_code":502,"message":"{\"message\":\"Provider returned error\",\"code\":502,\"metadata\":{\"raw\":\"{\\\"error\\\":{\\\"message\\\":\\\"Model not allowed\\\",\\\"type\\\":\\\"Forbidden\\\",\\\"code\\\":\\\"Forbidden\\\"},\\\"trace_id\\\":\\\"0597f41eee22bcf6a39af573348e53d9\\\",\\\"request_id\\\":\\\"c30401dc-6896-4e9d-b65a-671459aeb426\\\"}\",\"provider_name\":\"Ant Digital\",\"is_byok\":false,\"provider_error_code\":\"Forbidden\"}}"}]}
