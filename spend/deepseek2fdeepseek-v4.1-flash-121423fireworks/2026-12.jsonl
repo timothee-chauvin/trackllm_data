@@ -36,3 +36,5 @@
 {"timestamp":"2026-12-22T16:52:31Z","kind":"lt","cost":2.7e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-22T22:04:31Z","kind":"lt","cost":2.7e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-23T02:26:35Z","kind":"lt","cost":2.7e-6,"n_queries":2,"n_errors":0}
+{"timestamp":"2026-12-23T06:41:11Z","kind":"vetting","cost":1.35e-6,"n_queries":1,"n_errors":0}
+{"timestamp":"2026-12-23T06:45:33Z","kind":"onboard","cost":0.02659500000000822,"n_queries":19700,"n_errors":0}
