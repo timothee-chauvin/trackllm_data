@@ -41,3 +41,4 @@
 {"timestamp":"2026-12-22T08:58:55Z","kind":"lt","cost":1.35e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-22T16:52:31Z","kind":"lt","cost":1.35e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2026-12-22T22:04:31Z","kind":"lt","cost":1.35e-6,"n_queries":2,"n_errors":0}
+{"timestamp":"2026-12-23T00:53:09Z","kind":"monitor","cost":0.0001350000000000004,"n_queries":200,"n_errors":0}
