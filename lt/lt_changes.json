@@ -1682,5 +1682,6 @@
   "qwen2fqwen4-35b-a3b23primeintellect2ffast": [],
   "qwen2fqwen4-35b-a3b23primeintellect2fflex": [],
   "qwen2fqwen4-35b-a3b23primeintellect2ffp8": [],
-  "qwen2fqwen4-35b-a3b23alibaba": []
+  "qwen2fqwen4-35b-a3b23alibaba": [],
+  "qwen2fqwen4-35b-a3b23morph2ffp8": []
 }
