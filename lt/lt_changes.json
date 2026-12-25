@@ -1689,5 +1689,11 @@
   "z-ai2fglm-5.13atee23chutes2ffp8": [],
   "google2fgemma-4-26b-a4b-it3atee23chutes2ffp4": [],
   "google2fgemma-4-31b-it3atee23chutes2ffp4": [],
-  "qwen2fqwen3.6-27b3atee23chutes2ffp8": []
+  "qwen2fqwen3.6-27b3atee23chutes2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-101723fireworks2fus2fspot": [],
+  "deepseek2fdeepseek-v4.1-flash23fireworks2fus2fspot": [],
+  "nvidia2fnemotron-3.5-lightning23fireworks2fspot": [],
+  "qwen2fqwen3.5-27b3atee23chutes2ffp8": [],
+  "qwen2fqwen3.8-27b3atee23chutes2ffp8": [],
+  "qwen2fqwen4-max23alibaba2fus-east-1": []
 }
