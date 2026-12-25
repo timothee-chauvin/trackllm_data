@@ -1686,5 +1686,8 @@
   "qwen2fqwen4-35b-a3b23morph2ffp8": [],
   "deepseek2fdeepseek-v4-flash23cohere2ffp8": [],
   "qwen2fqwen4-35b-a3b3atee23chutes2ffp4": [],
-  "z-ai2fglm-5.13atee23chutes2ffp8": []
+  "z-ai2fglm-5.13atee23chutes2ffp8": [],
+  "google2fgemma-4-26b-a4b-it3atee23chutes2ffp4": [],
+  "google2fgemma-4-31b-it3atee23chutes2ffp4": [],
+  "qwen2fqwen3.6-27b3atee23chutes2ffp8": []
 }
