@@ -18,3 +18,4 @@
 {"timestamp":"2026-12-23T06:45:33Z","kind":"onboard","cost":0.1681764499999358,"n_queries":20000,"n_errors":3}
 {"timestamp":"2026-12-24T01:00:47Z","kind":"monitor","cost":0.0016819999999999958,"n_queries":200,"n_errors":0}
 {"timestamp":"2026-12-24T06:52:08Z","kind":"vetting","cost":8.41e-6,"n_queries":1,"n_errors":0}
+{"timestamp":"2026-12-25T00:58:19Z","kind":"monitor","cost":0.0016819999999999958,"n_queries":200,"n_errors":0}
