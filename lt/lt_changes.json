@@ -1695,5 +1695,9 @@
   "nvidia2fnemotron-3.5-lightning23fireworks2fspot": [],
   "qwen2fqwen3.5-27b3atee23chutes2ffp8": [],
   "qwen2fqwen3.8-27b3atee23chutes2ffp8": [],
-  "qwen2fqwen4-max23alibaba2fus-east-1": []
+  "qwen2fqwen4-max23alibaba2fus-east-1": [],
+  "deepseek2fdeepseek-v4.1-flash-101723fireworks2fultrafast": [],
+  "nvidia2fnemotron-3-ultra-550b-a55b23fireworks2fspot": [],
+  "qwen2fqwen4-35b-a3b23modal2ffp8": [],
+  "tencent2fhy4-flash23fireworks2fspot": []
 }
