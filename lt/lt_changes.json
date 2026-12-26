@@ -1189,7 +1189,17 @@
   "google2fgemma-4-31b-it23coreweave2fbf16": [],
   "ibm-granite2fgranite-4.1-8b23coreweave2fbf16": [],
   "meta-llama2fllama-3.1-70b-instruct23coreweave2fbf16": [],
-  "meta-llama2fllama-3.1-8b-instruct23coreweave2fbf16": [],
+  "meta-llama2fllama-3.1-8b-instruct23coreweave2fbf16": [
+    {
+      "endpoint": "meta-llama2fllama-3.1-8b-instruct23coreweave2fbf16",
+      "index": 1009,
+      "date": "2026-12-20T18:22:45Z",
+      "sigma": 1524.3826300877688,
+      "first_detected": "2026-12-26T21:00:13.816588Z",
+      "level_shift": 2.7357,
+      "published": true
+    }
+  ],
   "meta-llama2fllama-3.3-70b-instruct23coreweave2ffp16": [],
   "qwen2fqwen3-30b-a3b-instruct-250723coreweave2fbf16": [
     {
@@ -1238,7 +1248,7 @@
       "endpoint": "gryphe2fmythomax-l2-13b23parasail2ffp16",
       "index": 474,
       "date": "2026-09-01T05:08:37Z",
-      "sigma": 105.39276832358313,
+      "sigma": 105.39276832358311,
       "first_detected": "2026-09-08T10:37:41.653419Z",
       "level_shift": 7.1838,
       "published": true
@@ -1703,5 +1713,6 @@
   "deepseek2fdeepseek-v4.1-flash-101723baidu2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-101723together2fspot": [],
   "google2fgemma-4-31b-it23akashml2ffp4": [],
-  "deepseek2fdeepseek-v4.1-flash-101723coreweave2ffp8": []
+  "deepseek2fdeepseek-v4.1-flash-101723coreweave2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-101723fireworks2fspot2fflex": []
 }
