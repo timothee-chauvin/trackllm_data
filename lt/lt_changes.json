@@ -1699,5 +1699,8 @@
   "deepseek2fdeepseek-v4.1-flash-101723fireworks2fultrafast": [],
   "nvidia2fnemotron-3-ultra-550b-a55b23fireworks2fspot": [],
   "qwen2fqwen4-35b-a3b23modal2ffp8": [],
-  "tencent2fhy4-flash23fireworks2fspot": []
+  "tencent2fhy4-flash23fireworks2fspot": [],
+  "deepseek2fdeepseek-v4.1-flash-101723baidu2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-101723together2fspot": [],
+  "google2fgemma-4-31b-it23akashml2ffp4": []
 }
