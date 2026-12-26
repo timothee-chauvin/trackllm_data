@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "ornn",
+    "cost": [
+      0.1,
+      0.42
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 9.2e-7,
+    "created": "2026-09-10T06:21:25Z",
+    "last_seen": "2026-12-26T06:56:06Z",
+    "supports_temperature": true,
+    "supports_logprobs": true
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-26T07:00:25Z",
+    "last_recheck": "2026-12-26T07:00:25Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}

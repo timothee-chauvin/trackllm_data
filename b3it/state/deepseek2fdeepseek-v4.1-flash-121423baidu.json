@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "baidu",
+    "cost": [
+      0.105,
+      0.42
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 9.45e-7,
+    "created": "2026-12-14T12:23:00Z",
+    "last_seen": "2026-12-26T06:56:06Z",
+    "supports_temperature": true,
+    "supports_logprobs": true
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-26T07:00:25Z",
+    "last_recheck": "2026-12-26T07:00:25Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}
