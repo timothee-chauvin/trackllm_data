@@ -1,0 +1,26 @@
+{
+  "endpoint": {
+    "api": "openrouter",
+    "model": "reflection/beam-1.0-501b-a23b",
+    "provider": "reflection",
+    "cost": [
+      0.125,
+      0.4
+    ],
+    "max_logprobs": null,
+    "cost_per_request": 9.225e-6,
+    "created": "2026-10-16T14:21:39Z",
+    "last_seen": "2026-12-27T06:44:40Z",
+    "supports_temperature": true,
+    "supports_logprobs": false
+  },
+  "status": "retired",
+  "retired": {
+    "reason": "no_bis",
+    "since": "2026-12-27T06:56:25Z",
+    "last_recheck": "2026-12-27T06:56:25Z"
+  },
+  "epochs": [],
+  "deselected_since": null,
+  "reinit_timeout_streak": 0
+}
