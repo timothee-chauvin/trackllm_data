@@ -1192,11 +1192,11 @@
   "meta-llama2fllama-3.1-8b-instruct23coreweave2fbf16": [
     {
       "endpoint": "meta-llama2fllama-3.1-8b-instruct23coreweave2fbf16",
-      "index": 1009,
-      "date": "2026-12-20T18:22:45Z",
-      "sigma": 1524.3826300877688,
+      "index": 1012,
+      "date": "2026-12-21T08:54:11Z",
+      "sigma": 1585.5056636207134,
       "first_detected": "2026-12-26T21:00:13.816588Z",
-      "level_shift": 2.7357,
+      "level_shift": 2.8124857142857143,
       "published": true
     }
   ],
@@ -1716,5 +1716,19 @@
   "deepseek2fdeepseek-v4.1-flash-101723coreweave2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-101723fireworks2fspot2fflex": [],
   "deepseek2fdeepseek-v4.1-flash-121423cloudflare": [],
-  "moonshotai2fkimi-k3.1-pro23kt": []
+  "moonshotai2fkimi-k3.1-pro23kt": [],
+  "deepseek2fdeepseek-v4.1-flash-101723hyperbolic2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423cohere2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423fireworks2fultrafast": [],
+  "deepseek2fdeepseek-v4.1-flash-121423inferact-vllm": [],
+  "deepseek2fdeepseek-v4.1-flash-121423modal": [],
+  "deepseek2fdeepseek-v4.1-flash-121423modal2ffast": [],
+  "deepseek2fdeepseek-v4.1-flash-121423parasail2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423pareto-inference2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423particle-ai2fus": [],
+  "deepseek2fdeepseek-v4.1-flash-121423primeintellect": [],
+  "deepseek2fdeepseek-v4.1-flash-121423wafer2fmxfp4": [],
+  "deepseek2fdeepseek-v4.1-flash-121423wafer2fus": [],
+  "google2fgemma-4-31b-it23inferact-vllm2fopenrouter": [],
+  "qwen2fqwen4-35b-a3b23nextbit2ffp4": []
 }
