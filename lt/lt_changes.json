@@ -1730,5 +1730,9 @@
   "deepseek2fdeepseek-v4.1-flash-121423wafer2fmxfp4": [],
   "deepseek2fdeepseek-v4.1-flash-121423wafer2fus": [],
   "google2fgemma-4-31b-it23inferact-vllm2fopenrouter": [],
-  "qwen2fqwen4-35b-a3b23nextbit2ffp4": []
+  "qwen2fqwen4-35b-a3b23nextbit2ffp4": [],
+  "deepseek2fdeepseek-v4.1-flash-121423coreweave2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423makora2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423particle-ai2fus2ffast": [],
+  "deepseek2fdeepseek-v4.1-flash-121423pearl-research2ffp4": []
 }
