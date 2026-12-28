@@ -1741,5 +1741,11 @@
   "deepseek2fdeepseek-v4.1-flash-121423stepfun2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-121423streamlake2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-121423together": [],
-  "deepseek2fdeepseek-v4.1-flash-101723anyscale": []
+  "deepseek2fdeepseek-v4.1-flash-101723anyscale": [],
+  "deepseek2fdeepseek-v4.1-flash-121423ionstream": [],
+  "deepseek2fdeepseek-v4.1-flash-121423reka": [],
+  "deepseek2fdeepseek-v4.1-flash-121423sail-research2ffp4": [],
+  "deepseek2fdeepseek-v4.1-flash-121423sail-research2ffp42fus": [],
+  "deepseek2fdeepseek-v4.1-flash-121423together2fspot": [],
+  "moonshotai2fkimi-k3.1-pro23primalabs2fmxfp4": []
 }
