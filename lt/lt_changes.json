@@ -1196,7 +1196,7 @@
       "date": "2026-12-21T08:54:11Z",
       "sigma": 1585.5056636207134,
       "first_detected": "2026-12-26T21:00:13.816588Z",
-      "level_shift": 2.8124857142857143,
+      "level_shift": 2.769742857142857,
       "published": true
     }
   ],
@@ -1734,5 +1734,11 @@
   "deepseek2fdeepseek-v4.1-flash-121423coreweave2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-121423makora2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-121423particle-ai2fus2ffast": [],
-  "deepseek2fdeepseek-v4.1-flash-121423pearl-research2ffp4": []
+  "deepseek2fdeepseek-v4.1-flash-121423pearl-research2ffp4": [],
+  "deepseek2fdeepseek-v4.1-flash-121423fireworks2fus": [],
+  "deepseek2fdeepseek-v4.1-flash-121423fireworks2fus2fspot": [],
+  "deepseek2fdeepseek-v4.1-flash-121423morph2ffast": [],
+  "deepseek2fdeepseek-v4.1-flash-121423stepfun2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423streamlake2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423together": []
 }
