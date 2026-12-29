@@ -1,1 +1,1 @@
-{"seen_errors":[]}
+{"seen_errors":[{"http_code":400,"message":"{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"error\\\":{\\\"message\\\":\\\"Signed model 'morph-dsv41flash-1214-fast' is not a declared variant of 'morph-dsv41flash-1017-fast'\\\",\\\"type\\\":\\\"invalid_request_error\\\"}}\",\"provider_name\":\"Morph\",\"is_byok\":false}}"}]}
