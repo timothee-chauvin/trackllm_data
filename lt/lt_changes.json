@@ -1194,7 +1194,7 @@
       "endpoint": "meta-llama2fllama-3.1-8b-instruct23coreweave2fbf16",
       "index": 1012,
       "date": "2026-12-21T08:54:11Z",
-      "sigma": 1585.5056636207134,
+      "sigma": 1585.5056636207137,
       "first_detected": "2026-12-26T21:00:13.816588Z",
       "level_shift": 2.769742857142857,
       "published": true
@@ -1747,5 +1747,6 @@
   "deepseek2fdeepseek-v4.1-flash-121423sail-research2ffp4": [],
   "deepseek2fdeepseek-v4.1-flash-121423sail-research2ffp42fus": [],
   "deepseek2fdeepseek-v4.1-flash-121423together2fspot": [],
-  "moonshotai2fkimi-k3.1-pro23primalabs2fmxfp4": []
+  "moonshotai2fkimi-k3.1-pro23primalabs2fmxfp4": [],
+  "deepseek2fdeepseek-v4.1-flash-121423fireworks2fspot": []
 }
