@@ -1759,5 +1759,8 @@
   "particle-ai2fparticle-123particle-ai2ffp8": [],
   "deepseek2fdeepseek-v4.1-flash-12143atee23tinfoil": [],
   "moonshotai2fkimi-k3.1-pro23inferact-vllm": [],
-  "moonshotai2fkimi-k3.1-pro23inferact-vllm2fopenrouter": []
+  "moonshotai2fkimi-k3.1-pro23inferact-vllm2fopenrouter": [],
+  "deepseek2fdeepseek-v4.1-flash-121423fireworks2fflex": [],
+  "deepseek2fdeepseek-v4.1-flash-121423fireworks2fspot2fflex": [],
+  "deepseek2fdeepseek-v4.1-flash-121423primalabs2fmxfp4": []
 }
