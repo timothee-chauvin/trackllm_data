@@ -1,1 +1,1 @@
-{"seen_errors":[]}
+{"seen_errors":[{"http_code":403,"message":"{\"message\":\"Provider returned error\",\"code\":403,\"metadata\":{\"raw\":\"<html>\\r\\n<head><title>403 Forbidden</title></head>\\r\\n<body>\\r\\n<center><h1>403 Forbidden</h1></center>\\r\\n<hr><center>Microsoft-Azure-Application-Gateway/v2</center>\\r\\n</body>\\r\\n</html>\\r\\n\",\"provider_name\":\"KT\",\"is_byok\":false}}"}]}
