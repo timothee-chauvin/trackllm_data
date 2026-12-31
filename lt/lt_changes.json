@@ -1762,5 +1762,14 @@
   "moonshotai2fkimi-k3.1-pro23inferact-vllm2fopenrouter": [],
   "deepseek2fdeepseek-v4.1-flash-121423fireworks2fflex": [],
   "deepseek2fdeepseek-v4.1-flash-121423fireworks2fspot2fflex": [],
-  "deepseek2fdeepseek-v4.1-flash-121423primalabs2fmxfp4": []
+  "deepseek2fdeepseek-v4.1-flash-121423primalabs2fmxfp4": [],
+  "deepseek2fdeepseek-v4.1-flash-121423digitalocean": [],
+  "deepseek2fdeepseek-v4.1-flash-121423inferact-vllm2ffast": [],
+  "deepseek2fdeepseek-v4.1-flash-121423morph2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-12143atee23chutes2ffp8": [],
+  "google2fgemma-4-26b-a4b-it23inworld": [],
+  "google2fgemma-4-31b-it23inworld": [],
+  "nex-agi2fnex-ic23nex-agi2ffp8": [],
+  "qwen2fqwen4-35b-a3b23coreweave2fbf16": [],
+  "qwen2fqwen4-35b-a3b23pearl-research2ffp8": []
 }
