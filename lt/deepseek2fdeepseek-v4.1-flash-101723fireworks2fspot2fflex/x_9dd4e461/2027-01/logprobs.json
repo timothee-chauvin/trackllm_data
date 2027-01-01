@@ -1,1 +1,1 @@
-{"seen_tokens":[],"seen_logprobs":[]}
+{"seen_tokens":["It","Hey","你好","Hi","You"],"seen_logprobs":[{"tokens":[0,1,2,3,4],"logprobs":[-0.20759271,-2.2075927,-3.4575927,-4.2075925,-4.7075925]}]}
