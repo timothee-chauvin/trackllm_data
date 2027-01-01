@@ -1,0 +1,2 @@
+{"timestamp":"2027-01-01T01:44:49Z","kind":"monitor","cost":0.0005000000000000011,"n_queries":200,"n_errors":0}
+{"timestamp":"2027-01-01T01:44:49Z","kind":"reinit","cost":0.033697499999998506,"n_queries":15600,"n_errors":2121}

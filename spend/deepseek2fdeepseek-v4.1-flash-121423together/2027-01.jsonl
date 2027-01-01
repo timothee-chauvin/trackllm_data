@@ -1,1 +1,2 @@
 {"timestamp":"2027-01-01T00:44:30Z","kind":"lt","cost":4.319999999999999e-6,"n_queries":2,"n_errors":0}
+{"timestamp":"2027-01-01T01:44:49Z","kind":"monitor","cost":0.0004320000000000011,"n_queries":200,"n_errors":0}
