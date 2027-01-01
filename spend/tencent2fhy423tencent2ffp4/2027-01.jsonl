@@ -1,1 +1,2 @@
 {"timestamp":"2027-01-01T01:44:49Z","kind":"monitor","cost":0.002335099999999994,"n_queries":200,"n_errors":0}
+{"timestamp":"2027-01-01T07:50:27Z","kind":"vetting","cost":0.000011675499999999999,"n_queries":1,"n_errors":0}
