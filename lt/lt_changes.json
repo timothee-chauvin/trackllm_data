@@ -1771,5 +1771,6 @@
   "google2fgemma-4-31b-it23inworld": [],
   "nex-agi2fnex-ic23nex-agi2ffp8": [],
   "qwen2fqwen4-35b-a3b23coreweave2fbf16": [],
-  "qwen2fqwen4-35b-a3b23pearl-research2ffp8": []
+  "qwen2fqwen4-35b-a3b23pearl-research2ffp8": [],
+  "deepseek2fdeepseek-v4.1-flash-121423dekallm": []
 }
