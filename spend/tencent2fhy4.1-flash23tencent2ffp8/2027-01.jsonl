@@ -1,2 +1,3 @@
 {"timestamp":"2027-01-01T07:50:27Z","kind":"vetting","cost":1.0155e-6,"n_queries":1,"n_errors":0}
 {"timestamp":"2027-01-01T07:57:03Z","kind":"onboard","cost":0.020313884999996902,"n_queries":20000,"n_errors":0}
+{"timestamp":"2027-01-02T01:46:02Z","kind":"monitor","cost":0.00020309999999999957,"n_queries":200,"n_errors":0}
