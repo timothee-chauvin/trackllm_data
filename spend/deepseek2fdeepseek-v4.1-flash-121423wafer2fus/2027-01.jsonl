@@ -7,3 +7,4 @@
 {"timestamp":"2027-01-01T23:48:43Z","kind":"lt","cost":1.07e-6,"n_queries":2,"n_errors":0}
 {"timestamp":"2027-01-02T01:46:02Z","kind":"monitor","cost":0.00010599999999999953,"n_queries":200,"n_errors":0}
 {"timestamp":"2027-01-02T06:22:53Z","kind":"lt","cost":1.07e-6,"n_queries":2,"n_errors":0}
+{"timestamp":"2027-01-02T07:28:15Z","kind":"vetting","cost":5.35e-7,"n_queries":1,"n_errors":0}
