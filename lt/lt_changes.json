@@ -1772,5 +1772,7 @@
   "nex-agi2fnex-ic23nex-agi2ffp8": [],
   "qwen2fqwen4-35b-a3b23coreweave2fbf16": [],
   "qwen2fqwen4-35b-a3b23pearl-research2ffp8": [],
-  "deepseek2fdeepseek-v4.1-flash-121423dekallm": []
+  "deepseek2fdeepseek-v4.1-flash-121423dekallm": [],
+  "google2fgemma-4-26b-a4b-it23inferact-vllm2fnvfp4": [],
+  "qwen2fqwen3.8-27b23inferact-vllm2fnvfp4": []
 }
